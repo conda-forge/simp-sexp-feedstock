@@ -1,4 +1,4 @@
-{% set version = "0.3.2" %}
+{% set version = "0.3.3" %}
 
 package:
   name: simp-sexp
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/simp-sexp/simp_sexp-{{ version }}.tar.gz
-  sha256: 5e8ee29e5b2ae2c77279cf0e76014ffae21a54b57b1315a07009e7d4f8e4120b
+  sha256: 2dc990581d9b78b0bac021085d47acf9bd30549edb14de3f22e039eca8d22ac1
 
 build:
   noarch: python
